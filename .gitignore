@@ -1,0 +1,17 @@
+# Entorno virtual Python
+matriculas_soap/soap_env/
+
+# Archivos Python compilados
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VSCode
+.vscode/
+
+# Gradle / Java build
+matriculas_rest/demo/.gradle/
+matriculas_rest/demo/build/
+
+# Logs
+*.log

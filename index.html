@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plataforma Académica Unificada - UAV</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 1000px; margin: auto; padding: 20px; }
+        .module { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; }
+        h2 { border-bottom: 2px solid #0056b3; padding-bottom: 5px; }
+        input, select, button { padding: 8px; margin: 5px 0; }
+        pre { background: #eee; padding: 10px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+
+    <h1>Sistema Unificado de Gestión Académica</h1>
+    
+    <div class="module">
+        <h2>1. Módulo Alumno (SOAP) - Solo Registrar y Editar</h2>
+        <input type="text" id="alumno-nombre" placeholder="Nombre">
+        <input type="text" id="alumno-apellido" placeholder="Apellido">
+        <input type="email" id="alumno-email" placeholder="Email (Único)">
+        <input type="date" id="alumno-fecha" placeholder="Fecha Nacimiento">
+        <select id="alumno-genero">
+            <option value="H">Hombre</option>
+            <option value="M">Mujer</option>
+            <option value="O">Otro</option>
+        </select>
+        <br>
+        <button onclick="registrarAlumno()">Registrar Alumno (POST)</button>
+        <button onclick="editarAlumno()">Editar Alumno (SOAP Update)</button>
+        <br>
+        <input type="number" id="alumno-matricula" placeholder="Matrícula para Edición/Eliminación">
+        
+        <h3>Resultado SOAP:</h3>
+        <pre id="output-alumno"></pre>
+    </div>
+    
+    <hr>
+
+    <div class="module">
+        <h2>2. Módulo Curso (REST - Java) - Solo Registrar y Eliminar</h2>
+        <input type="text" id="curso-nombre" placeholder="Nombre Curso">
+        <input type="number" id="curso-creditos" placeholder="Créditos">
+        <input type="date" id="curso-fecha-inicio" placeholder="Fecha Inicio">
+        <button onclick="registrarCurso()">Registrar Curso (POST)</button>
+        <button onclick="eliminarCurso()">Eliminar por ID (DELETE)</button>
+        <br>
+        <input type="number" id="curso-id" placeholder="ID del Curso para Eliminar">
+        
+        <h3>Resultado REST:</h3>
+        <pre id="output-curso"></pre>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
